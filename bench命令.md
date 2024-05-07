@@ -466,19 +466,6 @@ bench build --force
 
 描述: 强制重新构建 Frappe 应用程序。 用法: bench build --force 说明: bench build --force 命令用于强制重新构建 Frappe 应用程序。通过运行此命令，你可以重新构建应用程序的前端资源，包括编译 JS 和 CSS 文件等。使用 --force 标志可以强制执行此操作。 请注意，重新构建应用程序可能会清除先前生成的构建文件并重新生成。确保在运行此命令之前备份必要的文件以避免数据丢失。谨慎使用 --force 标志，以免造成不可逆转的更改。
 
-Nginx 常用命令
-查看nignx版本
-
-nignx -v
-查看nginx服务状态
-
-sudo service nginx status
-启动nginx服务
-
-sudo service nginx start
-重启服务
-
-sudo service nginx restart
 
 
 
